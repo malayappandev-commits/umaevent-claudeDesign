@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery — Uma Events, Vijayawada</title>
+<meta name="description" content="Browse Uma Events décor setups in Vijayawada: wedding mandapams, entrance gates, corporate stages, birthdays and floral arrangements.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="video-bg">
+  <video id="bgVideo" muted loop playsinline autoplay preload="auto"><source src="assets/video2.mp4" type="video/mp4"></video>
+</div>
+<button id="soundToggle" class="sound-toggle icon-off" aria-label="Play low background music"><span class="icon"></span></button>
+
+
+
+<header id="siteHeader" class="solid">
+  <div class="logo">UMA EVENTS</div>
+  <div class="navlinks">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="gallery.html" class="active">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <a href="contact.html" class="navcta">Enquire</a>
+  <button id="navToggle" class="navtoggle" aria-label="Open menu"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
+</header>
+
+<div id="mobileMenu" class="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="gallery.html" class="active">Gallery</a>
+  <a href="contact.html">Contact</a>
+  <a href="contact.html" class="mm-cta">Enquire</a>
+</div>
+
+<section class="page-banner">
+  <div class="page-banner-content reveal">
+    <div class="eyebrow">Selected Work</div>
+    <h1>Gallery</h1>
+    <p>Every setup shown here is from an actual Uma Events function in Vijayawada.</p>
+  </div>
+</section>
+
+<div class="gallery-grid-wrap">
+  <div class="filter-row reveal">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="weddings">Weddings</button>
+    <button class="filter-btn" data-filter="entrance">Entrance Décor</button>
+    <button class="filter-btn" data-filter="corporate">Corporate</button>
+    <button class="filter-btn" data-filter="birthdays">Birthdays</button>
+    <button class="filter-btn" data-filter="floral">Floral</button>
+  </div>
+
+  <div class="grid-photos">
+    <div class="grid-photo reveal" data-cat="weddings"><img src="assets/img01.jpg" alt="Floral arch stage"><div class="cap"><div class="tag">Weddings</div><h3>Floral Mandapam</h3></div></div>
+    <div class="grid-photo reveal" data-cat="weddings"><img src="assets/img02.jpg" alt="Ornate wedding stage"><div class="cap"><div class="tag">Weddings</div><h3>Reception Stage</h3></div></div>
+    <div class="grid-photo reveal" data-cat="entrance"><img src="assets/img03.jpg" alt="Garden entrance"><div class="cap"><div class="tag">Entrance Décor</div><h3>Garden Entrance</h3></div></div>
+    <div class="grid-photo reveal" data-cat="weddings"><img src="assets/img04.jpg" alt="Gold peacock stage"><div class="cap"><div class="tag">Weddings</div><h3>Traditional Gold Stage</h3></div></div>
+    <div class="grid-photo reveal" data-cat="weddings"><img src="assets/img05.jpg" alt="Wedding stage with chandelier"><div class="cap"><div class="tag">Weddings</div><h3>Chandelier Stage</h3></div></div>
+    <div class="grid-photo reveal" data-cat="weddings"><img src="assets/img06.jpg" alt="Grand mandapam"><div class="cap"><div class="tag">Weddings</div><h3>Grand Mandapam</h3></div></div>
+    <div class="grid-photo reveal" data-cat="corporate"><img src="assets/img07.jpg" alt="Corporate LED stage"><div class="cap"><div class="tag">Corporate</div><h3>Branded Staging</h3></div></div>
+    <div class="grid-photo reveal" data-cat="entrance"><img src="assets/img08.jpg" alt="Night entrance"><div class="cap"><div class="tag">Entrance Décor</div><h3>Night Entrance</h3></div></div>
+    <div class="grid-photo reveal" data-cat="birthdays"><img src="assets/img09.jpg" alt="Birthday balloon décor"><div class="cap"><div class="tag">Birthdays</div><h3>Birthday Celebration</h3></div></div>
+    <div class="grid-photo reveal" data-cat="floral"><img src="assets/img10.jpg" alt="Marigold garland doorway"><div class="cap"><div class="tag">Floral</div><h3>Marigold Garlands</h3></div></div>
+  </div>
+</div>
+
+<section class="final-cta">
+  <div class="final-cta-content reveal">
+    <div class="eyebrow">Want to see setups like yours?</div>
+    <h2>Message us your function type</h2>
+    <div class="final-cta-ctas">
+      <a href="contact.html" class="btn-gold">Contact us</a>
+      <a href="https://wa.me/918185072939" target="_blank" rel="noreferrer" class="btn-outline">WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-links">
+    <a href="index.html">Home</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a>
+  </div>
+  UMA EVENTS · MOGALRAJPURAM, VIJAYAWADA · OPEN 24 HOURS MON–SAT
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
